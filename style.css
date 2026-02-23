@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.left {
+    width: 40%;
+    background-color: #19b37d;
+    color: #003333;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.left h1 {
+    font-size: 48px;
+}
+
+.left h2 {
+    color: blue;
+}
+
+.icon {
+    font-size: 80px;
+    margin-top: 30px;
+}
+
+.right {
+    width: 60%;
+    background-color: #1e2a30;
+    color: white;
+    padding: 60px;
+}
+
+.right h3 {
+    color: #ffc857;
+    letter-spacing: 2px;
+}
+
+.right a {
+    color: #4da6ff;
+    text-decoration: none;
+}
